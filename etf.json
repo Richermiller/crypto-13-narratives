@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-11-29T01:11:01.265Z",
+  "updatedAt": "2026-11-29T08:21:13.459Z",
   "source": "cryptoetf.today",
   "coins": {
     "LINK": {
@@ -208,7 +208,7 @@
     "BTC": {
       "date": "2026-11-27",
       "daily": -389.1,
-      "cum": 71767.6,
+      "cum": 71768.1,
       "aum": 71.77,
       "ytd": -5356.3,
       "count": 12,
@@ -221,7 +221,7 @@
         {
           "ticker": "fidelity",
           "name": "fidelity",
-          "cum": 10158
+          "cum": 10158.5
         },
         {
           "ticker": "grayscale",
@@ -492,8 +492,7 @@
     "etfTotalCount": 54,
     "etfPrevChange": 64.34900000000005,
     "fgi": 11,
-    "fgi_label": "Extreme Fear",
-    "stable": 243133201578
+    "fgi_label": "Extreme Fear"
   },
   "futures": {},
   "issuers": {
@@ -511,7 +510,7 @@
     },
     "fidelity": {
       "eth": 1048.3,
-      "btc": 10158,
+      "btc": 10158.5,
       "sol": 132,
       "xrp": 0
     },
@@ -590,30 +589,6 @@
       "sol": 2.8,
       "xrp": 222.5
     },
-    "ltcc": {
-      "ltc": 9.3
-    },
-    "tdot": {
-      "dot": 6.6
-    },
-    "gsui": {
-      "sui": 34.6
-    },
-    "hbr": {
-      "hbar": 44.1
-    },
-    "zcsh": {
-      "zec": 390.6
-    },
-    "nrr": {
-      "near": 60.7
-    },
-    "gava": {
-      "avax": 5.6
-    },
-    "clnk": {
-      "link": 44.3
-    },
     "tdog": {
       "doge": 1.4
     },
@@ -629,17 +604,41 @@
     "glnk": {
       "link": 119.2
     },
-    "suis": {
-      "sui": 19.7
-    },
     "gdog": {
       "doge": 7.7
     },
-    "vbnb": {
-      "bnb": 72.9
+    "clnk": {
+      "link": 44.3
+    },
+    "zcsh": {
+      "zec": 390.6
+    },
+    "suis": {
+      "sui": 19.7
+    },
+    "gsui": {
+      "sui": 34.6
+    },
+    "tdot": {
+      "dot": 6.6
+    },
+    "ltcc": {
+      "ltc": 9.3
+    },
+    "nrr": {
+      "near": 60.7
+    },
+    "hbr": {
+      "hbar": 44.1
+    },
+    "gava": {
+      "avax": 5.6
     },
     "vavx": {
       "avax": 13
+    },
+    "vbnb": {
+      "bnb": 72.9
     },
     "bwow": {
       "doge": 0.5
