@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-05T13:08:44.833Z",
+  "updatedAt": "2026-12-05T21:16:41.843Z",
   "source": "cryptoetf.today",
   "coins": {
     "LINK": {
@@ -208,10 +208,10 @@
     "BTC": {
       "date": "2026-12-04",
       "daily": -535.7,
-      "cum": 56639.5,
-      "aum": 56.64,
-      "ytd": -7155.4,
-      "count": 12,
+      "cum": 56675.8,
+      "aum": 56.68,
+      "ytd": -7223,
+      "count": 13,
       "funds": [
         {
           "ticker": "blackrock",
@@ -221,7 +221,7 @@
         {
           "ticker": "fidelity",
           "name": "fidelity",
-          "cum": 8023.9
+          "cum": 8024.8
         },
         {
           "ticker": "grayscale",
@@ -272,6 +272,11 @@
           "ticker": "wisdomTree",
           "name": "wisdomTree",
           "cum": 97
+        },
+        {
+          "ticker": "osprey",
+          "name": "osprey",
+          "cum": 35.4
         }
       ],
       "avg3": -353.712,
@@ -487,12 +492,13 @@
     }
   },
   "mkt": {
-    "etfTotalAum": 67.46,
+    "etfTotalAum": 67.51,
     "etfTotalFlow": -608,
-    "etfTotalCount": 54,
+    "etfTotalCount": 56,
     "etfPrevChange": 259.2750000000001,
     "fgi": 9,
-    "fgi_label": "Extreme Fear"
+    "fgi_label": "Extreme Fear",
+    "stable": 241300019316
   },
   "futures": {},
   "issuers": {
@@ -510,7 +516,7 @@
     },
     "fidelity": {
       "eth": 940.6,
-      "btc": 8023.9,
+      "btc": 8024.8,
       "sol": 113.9,
       "xrp": 0
     },
@@ -577,6 +583,12 @@
       "sol": 27.4,
       "xrp": 0
     },
+    "osprey": {
+      "eth": 0,
+      "btc": 35.4,
+      "sol": 0,
+      "xrp": 0
+    },
     "grayscaleBtc": {
       "eth": 0,
       "btc": 2925.5,
@@ -589,50 +601,53 @@
       "sol": 2.4,
       "xrp": 182.3
     },
-    "gdog": {
-      "doge": 7.2
-    },
-    "clnk": {
-      "link": 38.1
-    },
-    "hbr": {
-      "hbar": 37.1
-    },
-    "bava": {
-      "avax": 15.9
-    },
-    "zcsh": {
-      "zec": 542.2
-    },
     "ltcc": {
       "ltc": 7.9
-    },
-    "tdot": {
-      "dot": 5.7
-    },
-    "gava": {
-      "avax": 5
-    },
-    "glnk": {
-      "link": 103.9
-    },
-    "suis": {
-      "sui": 17.7
-    },
-    "tdog": {
-      "doge": 1.3
-    },
-    "gsui": {
-      "sui": 34.5
-    },
-    "nrr": {
-      "near": 87
     },
     "tsui": {
       "sui": 17.1
     },
+    "gava": {
+      "avax": 5
+    },
+    "tdog": {
+      "doge": 1.3
+    },
+    "glnk": {
+      "link": 103.9
+    },
+    "injc": {
+      "inj": 12.1
+    },
+    "gdog": {
+      "doge": 7.2
+    },
+    "nrr": {
+      "near": 87
+    },
+    "hbr": {
+      "hbar": 37.1
+    },
+    "gsui": {
+      "sui": 34.5
+    },
+    "tdot": {
+      "dot": 5.7
+    },
+    "zcsh": {
+      "zec": 542.2
+    },
     "trxs": {
       "trx": 40.8
+    },
+    "suis": {
+      "sui": 17.7
+    },
+    "bava": {
+      "avax": 15.9
+    },
+    "clnk": {
+      "link": 38.1
     },
     "vavx": {
       "avax": 12.1
