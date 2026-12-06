@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-06T03:10:58.364Z",
+  "updatedAt": "2026-12-06T11:22:30.625Z",
   "source": "cryptoetf.today",
   "coins": {
     "LINK": {
@@ -208,7 +208,7 @@
     "BTC": {
       "date": "2026-12-04",
       "daily": -535.7,
-      "cum": 56675.8,
+      "cum": 56679,
       "aum": 56.68,
       "ytd": -7223,
       "count": 13,
@@ -221,7 +221,7 @@
         {
           "ticker": "fidelity",
           "name": "fidelity",
-          "cum": 8024.8
+          "cum": 8028.1
         },
         {
           "ticker": "grayscale",
@@ -289,8 +289,8 @@
     "ETH": {
       "date": "2026-12-04",
       "daily": -70,
-      "cum": 7772.5,
-      "aum": 7.77,
+      "cum": 7779.2,
+      "aum": 7.78,
       "ytd": -1763.6,
       "count": 10,
       "funds": [
@@ -312,7 +312,7 @@
         {
           "ticker": "fidelity",
           "name": "fidelity",
-          "cum": 940.6
+          "cum": 947.3
         },
         {
           "ticker": "blackrock2",
@@ -492,13 +492,13 @@
     }
   },
   "mkt": {
-    "etfTotalAum": 67.51,
+    "etfTotalAum": 67.52,
     "etfTotalFlow": -608,
     "etfTotalCount": 56,
     "etfPrevChange": 259.2750000000001,
     "fgi": 8,
     "fgi_label": "Extreme Fear",
-    "stable": 241315357188
+    "stable": 241238230656
   },
   "futures": {},
   "issuers": {
@@ -515,8 +515,8 @@
       "xrp": 0
     },
     "fidelity": {
-      "eth": 940.6,
-      "btc": 8024.8,
+      "eth": 947.3,
+      "btc": 8028.1,
       "sol": 113.9,
       "xrp": 0
     },
@@ -601,29 +601,11 @@
       "sol": 2.4,
       "xrp": 182.3
     },
-    "tsui": {
-      "sui": 17.1
-    },
-    "injc": {
-      "inj": 12.1
-    },
     "nrr": {
       "near": 87
     },
-    "gava": {
-      "avax": 5
-    },
-    "glnk": {
-      "link": 103.9
-    },
     "gsui": {
       "sui": 34.5
-    },
-    "suis": {
-      "sui": 17.7
-    },
-    "tdot": {
-      "dot": 5.7
     },
     "ltcc": {
       "ltc": 7.9
@@ -631,14 +613,20 @@
     "hbr": {
       "hbar": 37.1
     },
-    "tdog": {
-      "doge": 1.3
+    "gava": {
+      "avax": 5
     },
-    "trxs": {
-      "trx": 40.8
+    "suis": {
+      "sui": 17.7
     },
-    "gdog": {
-      "doge": 7.2
+    "tdot": {
+      "dot": 5.7
+    },
+    "clnk": {
+      "link": 38.1
+    },
+    "injc": {
+      "inj": 12.1
     },
     "bava": {
       "avax": 15.9
@@ -646,8 +634,20 @@
     "zcsh": {
       "zec": 542.2
     },
-    "clnk": {
-      "link": 38.1
+    "trxs": {
+      "trx": 40.8
+    },
+    "tsui": {
+      "sui": 17.1
+    },
+    "glnk": {
+      "link": 103.9
+    },
+    "tdog": {
+      "doge": 1.3
+    },
+    "gdog": {
+      "doge": 7.2
     },
     "vbnb": {
       "bnb": 67.4
