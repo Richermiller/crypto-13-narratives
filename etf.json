@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-07T01:51:09.653Z",
+  "updatedAt": "2026-12-07T10:58:40.462Z",
   "source": "cryptoetf.today",
   "coins": {
     "LINK": {
@@ -208,7 +208,7 @@
     "BTC": {
       "date": "2026-12-04",
       "daily": -535.7,
-      "cum": 56679,
+      "cum": 56675.7,
       "aum": 56.68,
       "ytd": -7223,
       "count": 13,
@@ -221,7 +221,7 @@
         {
           "ticker": "fidelity",
           "name": "fidelity",
-          "cum": 8028.1
+          "cum": 8024.8
         },
         {
           "ticker": "grayscale",
@@ -256,7 +256,7 @@
         {
           "ticker": "valkyrie",
           "name": "valkyrie",
-          "cum": 273.2
+          "cum": 273.1
         },
         {
           "ticker": "franklin",
@@ -498,7 +498,7 @@
     "etfPrevChange": 259.2750000000001,
     "fgi": 6,
     "fgi_label": "Extreme Fear",
-    "stable": 241429212839
+    "stable": 241539867780
   },
   "futures": {},
   "issuers": {
@@ -516,7 +516,7 @@
     },
     "fidelity": {
       "eth": 947.3,
-      "btc": 8028.1,
+      "btc": 8024.8,
       "sol": 113.9,
       "xrp": 0
     },
@@ -567,7 +567,7 @@
     },
     "valkyrie": {
       "eth": 0,
-      "btc": 273.2,
+      "btc": 273.1,
       "sol": 0,
       "xrp": 0
     },
@@ -601,8 +601,47 @@
       "sol": 2.4,
       "xrp": 182.3
     },
+    "tsui": {
+      "sui": 17.1
+    },
+    "trxs": {
+      "trx": 40.8
+    },
+    "gava": {
+      "avax": 5
+    },
+    "clnk": {
+      "link": 38.1
+    },
+    "ltcc": {
+      "ltc": 7.9
+    },
     "glnk": {
       "link": 103.9
+    },
+    "bava": {
+      "avax": 15.9
+    },
+    "tdot": {
+      "dot": 5.7
+    },
+    "suis": {
+      "sui": 17.7
+    },
+    "injc": {
+      "inj": 12.1
+    },
+    "gsui": {
+      "sui": 34.5
+    },
+    "nrr": {
+      "near": 87
+    },
+    "hbr": {
+      "hbar": 37.1
+    },
+    "zcsh": {
+      "zec": 542.2
     },
     "tdog": {
       "doge": 1.3
@@ -610,50 +649,11 @@
     "gdog": {
       "doge": 7.2
     },
-    "nrr": {
-      "near": 87
-    },
-    "tdot": {
-      "dot": 5.7
-    },
-    "trxs": {
-      "trx": 40.8
-    },
-    "suis": {
-      "sui": 17.7
-    },
-    "ltcc": {
-      "ltc": 7.9
-    },
-    "bava": {
-      "avax": 15.9
-    },
-    "injc": {
-      "inj": 12.1
-    },
-    "zcsh": {
-      "zec": 542.2
-    },
-    "gsui": {
-      "sui": 34.5
-    },
-    "clnk": {
-      "link": 38.1
-    },
-    "hbr": {
-      "hbar": 37.1
-    },
-    "tsui": {
-      "sui": 17.1
-    },
-    "gava": {
-      "avax": 5
+    "vavx": {
+      "avax": 12.1
     },
     "vbnb": {
       "bnb": 67.4
-    },
-    "vavx": {
-      "avax": 12.1
     },
     "bwow": {
       "doge": 0.5
