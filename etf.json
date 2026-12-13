@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-13T03:45:13.200Z",
+  "updatedAt": "2026-12-13T18:56:05.717Z",
   "source": "cryptoetf.today",
   "coins": {
     "LINK": {
@@ -208,7 +208,7 @@
     "BTC": {
       "date": "2026-12-11",
       "daily": -197.2,
-      "cum": 54683,
+      "cum": 54683.2,
       "aum": 54.68,
       "ytd": -6652.2,
       "count": 13,
@@ -221,7 +221,7 @@
         {
           "ticker": "fidelity",
           "name": "fidelity",
-          "cum": 8326.2
+          "cum": 8326.4
         },
         {
           "ticker": "grayscale",
@@ -289,7 +289,7 @@
     "ETH": {
       "date": "2026-12-11",
       "daily": -3,
-      "cum": 7164.4,
+      "cum": 7164.3,
       "aum": 7.16,
       "ytd": -1785.3,
       "count": 10,
@@ -498,7 +498,7 @@
     "etfPrevChange": -185.898,
     "fgi": 7,
     "fgi_label": "Extreme Fear",
-    "stable": 241563829584
+    "stable": 241538272247
   },
   "futures": {},
   "issuers": {
@@ -516,7 +516,7 @@
     },
     "fidelity": {
       "eth": 728.8,
-      "btc": 8326.2,
+      "btc": 8326.4,
       "sol": 98.5,
       "xrp": 0
     },
@@ -601,11 +601,11 @@
       "sol": 1.9,
       "xrp": 172.7
     },
+    "gsui": {
+      "sui": 36.4
+    },
     "clnk": {
       "link": 33.4
-    },
-    "glnk": {
-      "link": 89.8
     },
     "injc": {
       "inj": 9.9
@@ -628,14 +628,17 @@
     "gava": {
       "avax": 4.8
     },
+    "bava": {
+      "avax": 15.3
+    },
+    "glnk": {
+      "link": 89.8
+    },
     "zcsh": {
       "zec": 400.5
     },
     "nrr": {
       "near": 68.8
-    },
-    "tsui": {
-      "sui": 16.2
     },
     "tdog": {
       "doge": 1.1
@@ -643,11 +646,8 @@
     "gdog": {
       "doge": 6.1
     },
-    "bava": {
-      "avax": 15.3
-    },
-    "gsui": {
-      "sui": 36.4
+    "tsui": {
+      "sui": 16.2
     },
     "vbnb": {
       "bnb": 58.4
