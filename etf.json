@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-17T08:18:45.299Z",
+  "updatedAt": "2026-12-17T15:44:56.405Z",
   "source": "cryptoetf.today",
   "coins": {
     "LINK": {
@@ -134,24 +134,24 @@
     },
     "LTC": {
       "date": "2026-12-16",
-      "daily": 0,
-      "cum": 16.2,
+      "daily": 0.4,
+      "cum": 16.6,
       "aum": 0.01,
-      "ytd": 8.6,
+      "ytd": 9,
       "count": 1,
       "funds": [
         {
           "ticker": "LTCC",
           "name": "Canary Litecoin ETF",
-          "cum": 16.2
+          "cum": 16.6
         }
       ],
-      "avg3": 0,
-      "avg7": 0,
-      "avg30": -0.022600000000000002,
-      "ratio": 0,
-      "ratio3": 0,
-      "prevChange": 0
+      "avg3": 0.13233333333333333,
+      "avg7": 0.05671428571428572,
+      "avg30": -0.009366666666666667,
+      "ratio": -6.054905948144382,
+      "ratio3": -14.128113879003557,
+      "prevChange": 0.397
     },
     "DOGE": {
       "date": "2026-12-16",
@@ -208,9 +208,9 @@
     "BTC": {
       "date": "2026-12-16",
       "daily": -281.6,
-      "cum": 50700.8,
+      "cum": 50698.6,
       "aum": 50.7,
-      "ytd": -7477.8,
+      "ytd": -7481.3,
       "count": 13,
       "funds": [
         {
@@ -246,7 +246,7 @@
         {
           "ticker": "vanEck",
           "name": "vanEck",
-          "cum": 612.5
+          "cum": 613.7
         },
         {
           "ticker": "morganStanley",
@@ -276,20 +276,20 @@
         {
           "ticker": "osprey",
           "name": "osprey",
-          "cum": 32.1
+          "cum": 28.8
         }
       ],
-      "avg3": -275.1693333333333,
-      "avg7": -66.97414285714285,
-      "avg30": -244.01030000000003,
-      "ratio": 0.27447260569386966,
-      "ratio3": 1.1276955658565777,
-      "prevChange": -30.832000000000022
+      "avg3": -276.3393333333333,
+      "avg7": -67.47557142857143,
+      "avg30": -244.12730000000005,
+      "ratio": 0.27639502599083104,
+      "ratio3": 1.1319476901327021,
+      "prevChange": -27.32200000000003
     },
     "ETH": {
       "date": "2026-12-16",
       "daily": -12,
-      "cum": 6745.8,
+      "cum": 6745.7,
       "aum": 6.75,
       "ytd": -1829.7,
       "count": 10,
@@ -312,7 +312,7 @@
         {
           "ticker": "fidelity",
           "name": "fidelity",
-          "cum": 673.8
+          "cum": 673.7
         },
         {
           "ticker": "blackrock2",
@@ -360,7 +360,7 @@
     "SOL": {
       "date": "2026-12-16",
       "daily": 0,
-      "cum": 747.3,
+      "cum": 747.2,
       "aum": 0.75,
       "ytd": 624.9,
       "count": 6,
@@ -373,7 +373,7 @@
         {
           "ticker": "fidelity",
           "name": "fidelity",
-          "cum": 94.7
+          "cum": 94.6
         },
         {
           "ticker": "grayscale",
@@ -493,12 +493,12 @@
   },
   "mkt": {
     "etfTotalAum": 60.07,
-    "etfTotalFlow": -290.8,
+    "etfTotalFlow": -290.40000000000003,
     "etfTotalCount": 56,
-    "etfPrevChange": -54.87600000000003,
+    "etfPrevChange": -50.96900000000005,
     "fgi": 8,
     "fgi_label": "Extreme Fear",
-    "stable": 240778597563
+    "stable": 240681242935
   },
   "futures": {},
   "issuers": {
@@ -515,9 +515,9 @@
       "xrp": 0
     },
     "fidelity": {
-      "eth": 673.8,
+      "eth": 673.7,
       "btc": 7474.2,
-      "sol": 94.7,
+      "sol": 94.6,
       "xrp": 0
     },
     "bitwise": {
@@ -536,7 +536,7 @@
     },
     "vanEck": {
       "eth": 57.7,
-      "btc": 612.5,
+      "btc": 613.7,
       "sol": 10,
       "xrp": 0
     },
@@ -585,7 +585,7 @@
     },
     "osprey": {
       "eth": 0,
-      "btc": 32.1,
+      "btc": 28.8,
       "sol": 0,
       "xrp": 0
     },
@@ -601,59 +601,59 @@
       "sol": 1.9,
       "xrp": 164.2
     },
-    "gava": {
-      "avax": 4.7
+    "gdog": {
+      "doge": 5.6
     },
     "nrr": {
       "near": 59.7
     },
-    "gsui": {
-      "sui": 33.4
+    "zcsh": {
+      "zec": 354.5
     },
     "tdot": {
       "dot": 5.3
     },
+    "gsui": {
+      "sui": 33.4
+    },
     "bava": {
       "avax": 15.1
     },
+    "tsui": {
+      "sui": 14.9
+    },
+    "vavx": {
+      "avax": 11.1
+    },
+    "hbr": {
+      "hbar": 35.3
+    },
+    "ltcc": {
+      "ltc": 9
+    },
+    "vbnb": {
+      "bnb": 56.1
+    },
+    "suis": {
+      "sui": 15.4
+    },
+    "trxs": {
+      "trx": 42
+    },
+    "injc": {
+      "inj": 9.5
+    },
+    "gava": {
+      "avax": 4.7
+    },
     "glnk": {
       "link": 86.4
-    },
-    "gdog": {
-      "doge": 5.6
     },
     "tdog": {
       "doge": 1.1
     },
     "clnk": {
       "link": 32.2
-    },
-    "tsui": {
-      "sui": 14.9
-    },
-    "zcsh": {
-      "zec": 354.5
-    },
-    "vavx": {
-      "avax": 11.1
-    },
-    "injc": {
-      "inj": 9.6
-    },
-    "suis": {
-      "sui": 15.9
-    },
-    "trxs": {
-      "trx": 42.1
-    },
-    "hbr": {
-      "hbar": 36.3
-    },
-    "vbnb": {
-      "bnb": 57.7
-    },
-    "ltcc": {
-      "ltc": 8.5
     },
     "bwow": {
       "doge": 0.5
