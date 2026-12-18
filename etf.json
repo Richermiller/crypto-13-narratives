@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-18T16:48:16.399Z",
+  "updatedAt": "2026-12-18T21:08:33.253Z",
   "source": "cryptoetf.today",
   "coins": {
     "LINK": {
@@ -497,8 +497,7 @@
     "etfTotalCount": 56,
     "etfPrevChange": 252.135,
     "fgi": 10,
-    "fgi_label": "Extreme Fear",
-    "stable": 240575756350
+    "fgi_label": "Extreme Fear"
   },
   "futures": {},
   "issuers": {
@@ -601,35 +600,11 @@
       "sol": 2,
       "xrp": 176.6
     },
-    "zcsh": {
-      "zec": 382.4
+    "gsui": {
+      "sui": 36.7
     },
-    "tdot": {
-      "dot": 5.8
-    },
-    "nrr": {
-      "near": 63.6
-    },
-    "glnk": {
-      "link": 96.1
-    },
-    "suis": {
-      "sui": 16.9
-    },
-    "bava": {
-      "avax": 16.3
-    },
-    "tsui": {
-      "sui": 16.2
-    },
-    "trxs": {
-      "trx": 42.2
-    },
-    "injc": {
-      "inj": 10.1
-    },
-    "ltcc": {
-      "ltc": 9.2
+    "clnk": {
+      "link": 35.8
     },
     "tdog": {
       "doge": 1.1
@@ -637,23 +612,47 @@
     "vavx": {
       "avax": 11.9
     },
-    "gdog": {
-      "doge": 6.1
+    "zcsh": {
+      "zec": 382.4
+    },
+    "nrr": {
+      "near": 63.6
     },
     "gava": {
       "avax": 5.1
     },
-    "vbnb": {
-      "bnb": 58.7
-    },
     "hbr": {
       "hbar": 38
     },
-    "gsui": {
-      "sui": 36.7
+    "ltcc": {
+      "ltc": 9.2
     },
-    "clnk": {
-      "link": 35.8
+    "vbnb": {
+      "bnb": 58.7
+    },
+    "tdot": {
+      "dot": 5.8
+    },
+    "suis": {
+      "sui": 16.9
+    },
+    "bava": {
+      "avax": 16.3
+    },
+    "glnk": {
+      "link": 96.1
+    },
+    "tsui": {
+      "sui": 16.2
+    },
+    "gdog": {
+      "doge": 6.1
+    },
+    "trxs": {
+      "trx": 42.2
+    },
+    "injc": {
+      "inj": 10.1
     },
     "bwow": {
       "doge": 0.5
