@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-18T11:07:55.254Z",
+  "updatedAt": "2026-12-18T16:48:16.399Z",
   "source": "cryptoetf.today",
   "coins": {
     "LINK": {
@@ -29,7 +29,7 @@
       "prevChange": 0
     },
     "HBAR": {
-      "date": "2026-12-16",
+      "date": "2026-12-17",
       "daily": 0,
       "cum": 114.3,
       "aum": 0.04,
@@ -44,7 +44,7 @@
       ],
       "avg3": 0,
       "avg7": 0,
-      "avg30": 0.025100000000000004,
+      "avg30": -0.0659,
       "ratio": 0,
       "ratio3": 0,
       "prevChange": 0
@@ -208,7 +208,7 @@
     "BTC": {
       "date": "2026-12-17",
       "daily": -89.3,
-      "cum": 53103.7,
+      "cum": 53101.8,
       "aum": 53.1,
       "ytd": -7570.6,
       "count": 13,
@@ -221,7 +221,7 @@
         {
           "ticker": "fidelity",
           "name": "fidelity",
-          "cum": 7823.5
+          "cum": 7821.7
         },
         {
           "ticker": "grayscale",
@@ -246,7 +246,7 @@
         {
           "ticker": "vanEck",
           "name": "vanEck",
-          "cum": 645
+          "cum": 644.9
         },
         {
           "ticker": "morganStanley",
@@ -360,7 +360,7 @@
     "SOL": {
       "date": "2026-12-17",
       "daily": 0,
-      "cum": 803.3,
+      "cum": 803.2,
       "aum": 0.8,
       "ytd": 624.9,
       "count": 6,
@@ -368,7 +368,7 @@
         {
           "ticker": "bitwise",
           "name": "bitwise",
-          "cum": 569.9
+          "cum": 569.8
         },
         {
           "ticker": "fidelity",
@@ -483,22 +483,22 @@
           "cum": 33.5
         }
       ],
-      "avg3": 1.8096666666666668,
-      "avg7": 0.9607142857142856,
-      "avg30": -0.8777333333333333,
-      "ratio": -1.0945400490440746,
-      "ratio3": -2.0617499620233937,
-      "prevChange": -1.0079999999999998
+      "avg3": 1.8099999999999998,
+      "avg7": 0.9608571428571429,
+      "avg30": -0.8776999999999998,
+      "ratio": -1.0947443806051533,
+      "ratio3": -2.0622080437507124,
+      "prevChange": -1.007
     }
   },
   "mkt": {
-    "etfTotalAum": 63.29,
+    "etfTotalAum": 63.3,
     "etfTotalFlow": -38.2,
     "etfTotalCount": 56,
-    "etfPrevChange": 252.13400000000001,
+    "etfPrevChange": 252.135,
     "fgi": 10,
     "fgi_label": "Extreme Fear",
-    "stable": 240804719060
+    "stable": 240575756350
   },
   "futures": {},
   "issuers": {
@@ -516,14 +516,14 @@
     },
     "fidelity": {
       "eth": 742.4,
-      "btc": 7823.5,
+      "btc": 7821.7,
       "sol": 101.7,
       "xrp": 0
     },
     "bitwise": {
       "eth": 157.1,
       "btc": 1542.9,
-      "sol": 569.9,
+      "sol": 569.8,
       "xrp": 314.4,
       "hyp": 108.3
     },
@@ -536,7 +536,7 @@
     },
     "vanEck": {
       "eth": 63.6,
-      "btc": 645,
+      "btc": 644.9,
       "sol": 10.8,
       "xrp": 0
     },
@@ -601,59 +601,59 @@
       "sol": 2,
       "xrp": 176.6
     },
-    "glnk": {
-      "link": 96.1
-    },
-    "clnk": {
-      "link": 35.8
-    },
-    "tsui": {
-      "sui": 16.2
-    },
-    "gava": {
-      "avax": 5.1
-    },
-    "tdog": {
-      "doge": 1.1
-    },
     "zcsh": {
       "zec": 382.4
-    },
-    "nrr": {
-      "near": 63.6
-    },
-    "gsui": {
-      "sui": 36.7
     },
     "tdot": {
       "dot": 5.8
     },
+    "nrr": {
+      "near": 63.6
+    },
+    "glnk": {
+      "link": 96.1
+    },
+    "suis": {
+      "sui": 16.9
+    },
     "bava": {
       "avax": 16.3
+    },
+    "tsui": {
+      "sui": 16.2
+    },
+    "trxs": {
+      "trx": 42.2
+    },
+    "injc": {
+      "inj": 10.1
+    },
+    "ltcc": {
+      "ltc": 9.2
+    },
+    "tdog": {
+      "doge": 1.1
+    },
+    "vavx": {
+      "avax": 11.9
     },
     "gdog": {
       "doge": 6.1
     },
-    "injc": {
-      "inj": 9.5
-    },
-    "suis": {
-      "sui": 15.4
+    "gava": {
+      "avax": 5.1
     },
     "vbnb": {
-      "bnb": 56.1
+      "bnb": 58.7
     },
     "hbr": {
-      "hbar": 35.3
+      "hbar": 38
     },
-    "trxs": {
-      "trx": 42
+    "gsui": {
+      "sui": 36.7
     },
-    "ltcc": {
-      "ltc": 9
-    },
-    "vavx": {
-      "avax": 11.1
+    "clnk": {
+      "link": 35.8
     },
     "bwow": {
       "doge": 0.5
