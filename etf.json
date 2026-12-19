@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-19T10:39:10.933Z",
+  "updatedAt": "2026-12-19T15:54:56.191Z",
   "source": "cryptoetf.today",
   "coins": {
     "LINK": {
@@ -208,7 +208,7 @@
     "BTC": {
       "date": "2026-12-18",
       "daily": 12.6,
-      "cum": 52586.3,
+      "cum": 52586.1,
       "aum": 52.59,
       "ytd": -7558,
       "count": 13,
@@ -221,7 +221,7 @@
         {
           "ticker": "fidelity",
           "name": "fidelity",
-          "cum": 7755.9
+          "cum": 7755.7
         },
         {
           "ticker": "grayscale",
@@ -360,7 +360,7 @@
     "SOL": {
       "date": "2026-12-18",
       "daily": 0,
-      "cum": 802.9,
+      "cum": 802.8,
       "aum": 0.8,
       "ytd": 624.9,
       "count": 6,
@@ -383,7 +383,7 @@
         {
           "ticker": "morganStanley",
           "name": "morganStanley",
-          "cum": 26.6
+          "cum": 26.5
         },
         {
           "ticker": "vanEck",
@@ -421,35 +421,35 @@
     "XRP": {
       "date": "2026-12-18",
       "daily": 0,
-      "cum": 845.5,
-      "aum": 0.85,
+      "cum": 827.6,
+      "aum": 0.83,
       "ytd": 591.5,
       "count": 5,
       "funds": [
         {
           "ticker": "bitwise",
           "name": "bitwise",
-          "cum": 314.4
+          "cum": 308
         },
         {
           "ticker": "franklin",
           "name": "franklin",
-          "cum": 238.8
+          "cum": 233.4
         },
         {
           "ticker": "canary",
           "name": "canary",
-          "cum": 176.6
+          "cum": 173
         },
         {
           "ticker": "twentyOneShares",
           "name": "twentyOneShares",
-          "cum": 80.9
+          "cum": 79.1
         },
         {
           "ticker": "grayscale",
           "name": "grayscale",
-          "cum": 34.8
+          "cum": 34.1
         }
       ],
       "avg3": 0,
@@ -492,13 +492,13 @@
     }
   },
   "mkt": {
-    "etfTotalAum": 62.89,
+    "etfTotalAum": 62.87,
     "etfTotalFlow": 57.9,
     "etfTotalCount": 56,
     "etfPrevChange": 96.11800000000001,
     "fgi": 12,
     "fgi_label": "Extreme Fear",
-    "stable": 239451772244
+    "stable": 239469895715
   },
   "futures": {},
   "issuers": {
@@ -516,7 +516,7 @@
     },
     "fidelity": {
       "eth": 741.4,
-      "btc": 7755.9,
+      "btc": 7755.7,
       "sol": 101.7,
       "xrp": 0
     },
@@ -524,14 +524,14 @@
       "eth": 157.9,
       "btc": 1529.2,
       "sol": 569.8,
-      "xrp": 314.4,
+      "xrp": 308,
       "hyp": 109.2
     },
     "twentyOneShares": {
       "eth": 11.5,
       "btc": 1235.1,
       "sol": 2.9,
-      "xrp": 80.9,
+      "xrp": 79.1,
       "hyp": 34.9
     },
     "vanEck": {
@@ -550,13 +550,13 @@
       "eth": 29.5,
       "btc": 246.1,
       "sol": 8,
-      "xrp": 238.8
+      "xrp": 233.4
     },
     "grayscale": {
       "eth": 1002.3,
       "btc": 5291.6,
       "sol": 78.6,
-      "xrp": 34.8,
+      "xrp": 34.1,
       "hyp": 156.4
     },
     "grayscaleCrypto": {
@@ -580,7 +580,7 @@
     "morganStanley": {
       "eth": 27.8,
       "btc": 533.7,
-      "sol": 26.6,
+      "sol": 26.5,
       "xrp": 0
     },
     "osprey": {
@@ -599,58 +599,58 @@
       "eth": 0,
       "btc": 0,
       "sol": 2,
-      "xrp": 176.6
-    },
-    "tdog": {
-      "doge": 1.1
-    },
-    "gava": {
-      "avax": 5.1
+      "xrp": 173
     },
     "glnk": {
       "link": 97
     },
-    "gdog": {
-      "doge": 6.2
+    "tdot": {
+      "dot": 5.8
     },
-    "gsui": {
-      "sui": 37
+    "gava": {
+      "avax": 5.1
     },
     "zcsh": {
       "zec": 375
     },
+    "ltcc": {
+      "ltc": 9.2
+    },
+    "hbr": {
+      "hbar": 37.8
+    },
+    "tdog": {
+      "doge": 1.1
+    },
+    "trxs": {
+      "trx": 42.4
+    },
+    "gdog": {
+      "doge": 6.2
+    },
+    "injc": {
+      "inj": 9.8
+    },
     "tsui": {
       "sui": 16.5
     },
-    "tdot": {
-      "dot": 5.8
+    "suis": {
+      "sui": 17.1
     },
-    "injc": {
-      "inj": 10.1
-    },
-    "trxs": {
-      "trx": 42.2
-    },
-    "ltcc": {
-      "ltc": 9.2
+    "gsui": {
+      "sui": 37
     },
     "vavx": {
       "avax": 11.9
     },
-    "suis": {
-      "sui": 16.9
-    },
     "vbnb": {
       "bnb": 58.7
     },
-    "hbr": {
-      "hbar": 38
+    "nrr": {
+      "near": 63.6
     },
     "clnk": {
       "link": 35.8
-    },
-    "nrr": {
-      "near": 63.6
     },
     "bava": {
       "avax": 16.3
