@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-22T20:00:46.465Z",
+  "updatedAt": "2026-12-23T00:19:18.284Z",
   "source": "cryptoetf.today",
   "coins": {
     "LINK": {
@@ -21,12 +21,12 @@
           "cum": 47.8
         }
       ],
-      "avg3": -0.247,
-      "avg7": -0.10585714285714286,
-      "avg30": -0.07936666666666664,
-      "ratio": 1.3337733245335097,
-      "ratio3": 3.112137757244856,
-      "prevChange": -0.741
+      "avg3": -0.24666666666666667,
+      "avg7": -0.10571428571428572,
+      "avg30": -0.07933333333333331,
+      "ratio": 1.3325330132052826,
+      "ratio3": 3.1092436974789925,
+      "prevChange": -0.74
     },
     "HBAR": {
       "date": "2026-12-21",
@@ -208,8 +208,8 @@
     "BTC": {
       "date": "2026-12-21",
       "daily": -216.7,
-      "cum": 51380.2,
-      "aum": 51.38,
+      "cum": 51388.4,
+      "aum": 51.39,
       "ytd": -7774.7,
       "count": 13,
       "funds": [
@@ -226,12 +226,12 @@
         {
           "ticker": "grayscale",
           "name": "grayscale",
-          "cum": 5179.4
+          "cum": 5178.7
         },
         {
           "ticker": "grayscaleBtc",
           "name": "grayscaleBtc",
-          "cum": 2761.3
+          "cum": 2770.1
         },
         {
           "ticker": "bitwise",
@@ -279,19 +279,19 @@
           "cum": 29.3
         }
       ],
-      "avg3": -97.80533333333335,
-      "avg7": -188.50842857142857,
-      "avg30": -228.31683333333328,
-      "ratio": 0.8256440220341263,
-      "ratio3": 0.42837548114790797,
-      "prevChange": -229.241
+      "avg3": -97.81,
+      "avg7": -188.51042857142855,
+      "avg30": -228.31729999999996,
+      "ratio": 0.8256510942071783,
+      "ratio3": 0.4283950449659313,
+      "prevChange": -229.255
     },
     "ETH": {
       "date": "2026-12-21",
       "daily": 26.6,
-      "cum": 7415.6,
+      "cum": 7421.2,
       "aum": 7.42,
-      "ytd": -1710.8,
+      "ytd": -1710.9,
       "count": 10,
       "funds": [
         {
@@ -302,12 +302,12 @@
         {
           "ticker": "grayscaleCrypto",
           "name": "grayscaleCrypto",
-          "cum": 1179.7
+          "cum": 1185.3
         },
         {
           "ticker": "grayscale",
           "name": "grayscale",
-          "cum": 992.9
+          "cum": 992.7
         },
         {
           "ticker": "fidelity",
@@ -350,18 +350,18 @@
           "cum": 11.3
         }
       ],
-      "avg3": 39.62033333333333,
-      "avg7": 10.203999999999999,
-      "avg30": -43.45163333333335,
-      "ratio": -0.23483582128481542,
-      "ratio3": -0.9118260993641202,
-      "prevChange": -16.370999999999995
+      "avg3": 39.61,
+      "avg7": 10.19957142857143,
+      "avg30": -43.45266666666668,
+      "ratio": -0.23472831959461085,
+      "ratio3": -0.9115666088770921,
+      "prevChange": -16.401999999999997
     },
     "SOL": {
       "date": "2026-12-21",
       "daily": -6.4,
-      "cum": 784.2,
-      "aum": 0.78,
+      "cum": 788.2,
+      "aum": 0.79,
       "ytd": 618.5,
       "count": 6,
       "funds": [
@@ -378,7 +378,7 @@
         {
           "ticker": "grayscale",
           "name": "grayscale",
-          "cum": 77.5
+          "cum": 81.5
         },
         {
           "ticker": "morganStanley",
@@ -421,7 +421,7 @@
     "XRP": {
       "date": "2026-12-21",
       "daily": 0,
-      "cum": 803.8,
+      "cum": 804.7,
       "aum": 0.8,
       "ytd": 591.5,
       "count": 5,
@@ -449,7 +449,7 @@
         {
           "ticker": "grayscale",
           "name": "grayscale",
-          "cum": 33.1
+          "cum": 34
         }
       ],
       "avg3": 0,
@@ -462,25 +462,25 @@
     "HYPE": {
       "date": "2026-12-21",
       "daily": 2.9,
-      "cum": 299.9,
-      "aum": 0.3,
+      "cum": 313.7,
+      "aum": 0.31,
       "ytd": 282.8,
       "count": 3,
       "funds": [
         {
           "ticker": "grayscale",
           "name": "grayscale",
-          "cum": 155
+          "cum": 162.1
         },
         {
           "ticker": "bitwise",
           "name": "bitwise",
-          "cum": 110.5
+          "cum": 115.6
         },
         {
           "ticker": "twentyOneShares",
           "name": "twentyOneShares",
-          "cum": 34.4
+          "cum": 36
         }
       ],
       "avg3": 2.3556666666666666,
@@ -492,13 +492,13 @@
     }
   },
   "mkt": {
-    "etfTotalAum": 61.49,
+    "etfTotalAum": 61.58,
     "etfTotalFlow": -193.6,
     "etfTotalCount": 56,
-    "etfPrevChange": -251.41000000000003,
-    "fgi": 12,
+    "etfPrevChange": -251.454,
+    "fgi": 10,
     "fgi_label": "Extreme Fear",
-    "stable": 239025752018
+    "stable": 238627049061
   },
   "futures": {},
   "issuers": {
@@ -525,14 +525,14 @@
       "btc": 1498.8,
       "sol": 554.7,
       "xrp": 299.1,
-      "hyp": 110.5
+      "hyp": 115.6
     },
     "twentyOneShares": {
       "eth": 11.3,
       "btc": 1186.6,
       "sol": 3,
       "xrp": 76.8,
-      "hyp": 34.4
+      "hyp": 36
     },
     "vanEck": {
       "eth": 62.8,
@@ -553,14 +553,14 @@
       "xrp": 226.7
     },
     "grayscale": {
-      "eth": 992.9,
-      "btc": 5179.4,
-      "sol": 77.5,
-      "xrp": 33.1,
-      "hyp": 155
+      "eth": 992.7,
+      "btc": 5178.7,
+      "sol": 81.5,
+      "xrp": 34,
+      "hyp": 162.1
     },
     "grayscaleCrypto": {
-      "eth": 1179.7,
+      "eth": 1185.3,
       "btc": 0,
       "sol": 0,
       "xrp": 0
@@ -591,7 +591,7 @@
     },
     "grayscaleBtc": {
       "eth": 0,
-      "btc": 2761.3,
+      "btc": 2770.1,
       "sol": 0,
       "xrp": 0
     },
@@ -601,59 +601,59 @@
       "sol": 2,
       "xrp": 168.1
     },
-    "zcsh": {
-      "zec": 350.7
-    },
-    "vavx": {
-      "avax": 11.3
-    },
-    "gdog": {
-      "doge": 6.1
+    "gava": {
+      "avax": 4.9
     },
     "glnk": {
-      "link": 95.7
+      "link": 97.4
+    },
+    "zcsh": {
+      "zec": 413.1
+    },
+    "gdog": {
+      "doge": 6.5
     },
     "gsui": {
-      "sui": 35.4
-    },
-    "ltcc": {
-      "ltc": 9.2
-    },
-    "gava": {
-      "avax": 4.8
-    },
-    "clnk": {
-      "link": 35.7
-    },
-    "tdog": {
-      "doge": 1.1
-    },
-    "injc": {
-      "inj": 9.7
-    },
-    "trxs": {
-      "trx": 42
-    },
-    "tsui": {
-      "sui": 15.8
-    },
-    "nrr": {
-      "near": 59.5
-    },
-    "vbnb": {
-      "bnb": 57.6
-    },
-    "hbr": {
-      "hbar": 35.7
-    },
-    "suis": {
-      "sui": 17.1
+      "sui": 35.9
     },
     "bava": {
       "avax": 15.4
     },
+    "trxs": {
+      "trx": 42
+    },
+    "vavx": {
+      "avax": 11.3
+    },
     "tdot": {
       "dot": 5.4
+    },
+    "tsui": {
+      "sui": 15.8
+    },
+    "vbnb": {
+      "bnb": 57.6
+    },
+    "ltcc": {
+      "ltc": 9.2
+    },
+    "tdog": {
+      "doge": 1.1
+    },
+    "hbr": {
+      "hbar": 35.7
+    },
+    "injc": {
+      "inj": 9.7
+    },
+    "nrr": {
+      "near": 59.5
+    },
+    "suis": {
+      "sui": 17.1
+    },
+    "clnk": {
+      "link": 35.7
     },
     "bwow": {
       "doge": 0.5
