@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-27T09:53:18.434Z",
+  "updatedAt": "2026-12-27T16:59:19.195Z",
   "source": "cryptoetf.today",
   "coins": {
     "LINK": {
@@ -498,7 +498,7 @@
     "etfPrevChange": 319.60800000000006,
     "fgi": 16,
     "fgi_label": "Extreme Fear",
-    "stable": 239147000891
+    "stable": 239203384539
   },
   "futures": {},
   "issuers": {
@@ -622,20 +622,20 @@
     "tdog": {
       "doge": 1.2
     },
-    "glnk": {
-      "link": 97.5
-    },
     "zcsh": {
       "zec": 451.2
     },
-    "gsui": {
-      "sui": 36.4
+    "glnk": {
+      "link": 97.5
+    },
+    "injc": {
+      "inj": 10.3
     },
     "gdog": {
       "doge": 6.4
     },
-    "injc": {
-      "inj": 10.3
+    "gsui": {
+      "sui": 36.4
     },
     "trxs": {
       "trx": 43.1
