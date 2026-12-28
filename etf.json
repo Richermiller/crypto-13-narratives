@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-28T09:15:10.149Z",
+  "updatedAt": "2026-12-28T20:07:37.889Z",
   "source": "cryptoetf.today",
   "coins": {
     "LINK": {
@@ -208,7 +208,7 @@
     "BTC": {
       "date": "2026-12-24",
       "daily": 281.7,
-      "cum": 55662.2,
+      "cum": 55662.1,
       "aum": 55.66,
       "ytd": -7550.4,
       "count": 13,
@@ -246,7 +246,7 @@
         {
           "ticker": "vanEck",
           "name": "vanEck",
-          "cum": 680.2
+          "cum": 680.1
         },
         {
           "ticker": "morganStanley",
@@ -289,7 +289,7 @@
     "ETH": {
       "date": "2026-12-24",
       "daily": 36.4,
-      "cum": 7745.4,
+      "cum": 7745.3,
       "aum": 7.75,
       "ytd": -1720.7,
       "count": 10,
@@ -327,7 +327,7 @@
         {
           "ticker": "vanEck",
           "name": "vanEck",
-          "cum": 65.7
+          "cum": 65.6
         },
         {
           "ticker": "franklin",
@@ -360,7 +360,7 @@
     "SOL": {
       "date": "2026-12-24",
       "daily": 4.1,
-      "cum": 826.1,
+      "cum": 826,
       "aum": 0.83,
       "ytd": 622.6,
       "count": 6,
@@ -368,7 +368,7 @@
         {
           "ticker": "bitwise",
           "name": "bitwise",
-          "cum": 584
+          "cum": 583.9
         },
         {
           "ticker": "fidelity",
@@ -497,7 +497,8 @@
     "etfTotalCount": 56,
     "etfPrevChange": 319.60800000000006,
     "fgi": 13,
-    "fgi_label": "Extreme Fear"
+    "fgi_label": "Extreme Fear",
+    "stable": 238475249660
   },
   "futures": {},
   "issuers": {
@@ -522,7 +523,7 @@
     "bitwise": {
       "eth": 162.2,
       "btc": 1584.8,
-      "sol": 584,
+      "sol": 583.9,
       "xrp": 322.7,
       "hyp": 117.9
     },
@@ -534,8 +535,8 @@
       "hyp": 40.5
     },
     "vanEck": {
-      "eth": 65.7,
-      "btc": 680.2,
+      "eth": 65.6,
+      "btc": 680.1,
       "sol": 11.2,
       "xrp": 0
     },
@@ -612,14 +613,26 @@
     "tsui": {
       "sui": 16.1
     },
+    "glnk": {
+      "link": 97.5
+    },
     "suis": {
       "sui": 17.5
+    },
+    "gdog": {
+      "doge": 6.4
     },
     "tdot": {
       "dot": 5.5
     },
+    "gsui": {
+      "sui": 36.4
+    },
     "ltcc": {
       "ltc": 9.1
+    },
+    "tdog": {
+      "doge": 1.2
     },
     "hbr": {
       "hbar": 37.3
@@ -633,26 +646,14 @@
     "clnk": {
       "link": 36.5
     },
-    "tdog": {
-      "doge": 1.2
+    "vbnb": {
+      "bnb": 60.2
     },
     "zcsh": {
       "zec": 451.2
     },
-    "gsui": {
-      "sui": 36.4
-    },
-    "glnk": {
-      "link": 97.5
-    },
-    "gdog": {
-      "doge": 6.4
-    },
-    "vbnb": {
-      "bnb": 59.7
-    },
     "vavx": {
-      "avax": 11.4
+      "avax": 11.7
     },
     "bwow": {
       "doge": 0.5
