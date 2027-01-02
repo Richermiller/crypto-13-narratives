@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2027-01-02T01:18:48.440Z",
+  "updatedAt": "2027-01-02T07:47:06.831Z",
   "source": "cryptoetf.today",
   "coins": {
     "LINK": {
@@ -50,9 +50,9 @@
       "prevChange": 0
     },
     "BNB": {
-      "date": "2026-12-30",
-      "daily": 0.2,
-      "cum": 99.5,
+      "date": "2026-12-31",
+      "daily": -0.2,
+      "cum": 99.3,
       "aum": 0.06,
       "ytd": 0,
       "count": 1,
@@ -60,15 +60,15 @@
         {
           "ticker": "VBNB",
           "name": "VanEck BNB ETF",
-          "cum": 99.5
+          "cum": 99.3
         }
       ],
-      "avg3": 0.059,
-      "avg7": 0.025285714285714283,
-      "avg30": -0.0002666666666666669,
-      "ratio": -94.82142857142848,
-      "ratio3": -221.2499999999998,
-      "prevChange": 0.177
+      "avg3": -0.0006666666666666673,
+      "avg7": -0.00028571428571428595,
+      "avg30": -0.006233333333333333,
+      "ratio": 0.04583651642475176,
+      "ratio3": 0.10695187165775412,
+      "prevChange": -0.356
     },
     "SUI": {
       "date": "2026-12-31",
@@ -493,11 +493,12 @@
   },
   "mkt": {
     "etfTotalAum": 68,
-    "etfTotalFlow": -58.99999999999999,
+    "etfTotalFlow": -59.39999999999999,
     "etfTotalCount": 56,
-    "etfPrevChange": -144.70899999999997,
+    "etfPrevChange": -145.242,
     "fgi": 12,
-    "fgi_label": "Extreme Fear"
+    "fgi_label": "Extreme Fear",
+    "stable": 237855277180
   },
   "futures": {},
   "issuers": {
@@ -600,35 +601,17 @@
       "sol": 2,
       "xrp": 166.2
     },
-    "injc": {
-      "inj": 10.2
-    },
-    "trxs": {
-      "trx": 43.1
-    },
     "nrr": {
       "near": 68.4
-    },
-    "glnk": {
-      "link": 92.6
-    },
-    "zcsh": {
-      "zec": 674.2
-    },
-    "gsui": {
-      "sui": 34.9
-    },
-    "gava": {
-      "avax": 4.6
     },
     "gdog": {
       "doge": 6
     },
+    "trxs": {
+      "trx": 43.1
+    },
     "hbr": {
       "hbar": 34.4
-    },
-    "ltcc": {
-      "ltc": 8.8
     },
     "suis": {
       "sui": 16.7
@@ -636,20 +619,38 @@
     "bava": {
       "avax": 14.9
     },
+    "gsui": {
+      "sui": 34.9
+    },
+    "ltcc": {
+      "ltc": 8.8
+    },
+    "zcsh": {
+      "zec": 674.2
+    },
     "clnk": {
       "link": 34.6
     },
-    "vbnb": {
-      "bnb": 60
+    "gava": {
+      "avax": 4.6
+    },
+    "glnk": {
+      "link": 92.6
+    },
+    "injc": {
+      "inj": 10.2
+    },
+    "tdot": {
+      "dot": 5.2
     },
     "vavx": {
       "avax": 10.9
     },
+    "vbnb": {
+      "bnb": 60
+    },
     "tsui": {
       "sui": 15.1
-    },
-    "tdot": {
-      "dot": 5.2
     },
     "tdog": {
       "doge": 1.1
