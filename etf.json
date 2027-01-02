@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2027-01-01T19:40:41.760Z",
+  "updatedAt": "2027-01-02T01:18:48.440Z",
   "source": "cryptoetf.today",
   "coins": {
     "LINK": {
@@ -496,9 +496,8 @@
     "etfTotalFlow": -58.99999999999999,
     "etfTotalCount": 56,
     "etfPrevChange": -144.70899999999997,
-    "fgi": 19,
-    "fgi_label": "Extreme Fear",
-    "stable": 237930532192
+    "fgi": 12,
+    "fgi_label": "Extreme Fear"
   },
   "futures": {},
   "issuers": {
@@ -604,17 +603,14 @@
     "injc": {
       "inj": 10.2
     },
-    "glnk": {
-      "link": 92.6
-    },
-    "suis": {
-      "sui": 16.7
-    },
-    "gdog": {
-      "doge": 6
-    },
     "trxs": {
       "trx": 43.1
+    },
+    "nrr": {
+      "near": 68.4
+    },
+    "glnk": {
+      "link": 92.6
     },
     "zcsh": {
       "zec": 674.2
@@ -622,38 +618,41 @@
     "gsui": {
       "sui": 34.9
     },
-    "clnk": {
-      "link": 34.6
-    },
-    "nrr": {
-      "near": 68.4
-    },
     "gava": {
       "avax": 4.6
     },
-    "ltcc": {
-      "ltc": 8.8
+    "gdog": {
+      "doge": 6
     },
     "hbr": {
       "hbar": 34.4
     },
+    "ltcc": {
+      "ltc": 8.8
+    },
+    "suis": {
+      "sui": 16.7
+    },
     "bava": {
       "avax": 14.9
     },
-    "tsui": {
-      "sui": 15.1
+    "clnk": {
+      "link": 34.6
     },
     "vbnb": {
       "bnb": 60
+    },
+    "vavx": {
+      "avax": 10.9
+    },
+    "tsui": {
+      "sui": 15.1
     },
     "tdot": {
       "dot": 5.2
     },
     "tdog": {
       "doge": 1.1
-    },
-    "vavx": {
-      "avax": 10.9
     },
     "bwow": {
       "doge": 0.5
